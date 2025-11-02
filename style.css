@@ -1,0 +1,218 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: gilroy;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+}
+
+main{
+    width: 100%;
+    background-color: #D5FF40;
+}
+nav{
+    padding: 35px 60px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+nav .part2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 100px; 
+}
+nav h2{
+    font-size: 25px;
+    font-weight: 550;
+}
+nav a{
+    font-size: 19px;
+    color: black;
+    text-decoration: none;
+}
+
+section{
+    width: 100%;
+    padding: 35px 50px;
+    /* background-color: red; */
+}
+section .hero-part1{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    /* background-color: red; */
+    h1{
+        font-size: 200px;
+        line-height: 150px;
+    }
+}
+.hero-part1 .video{
+    height: 85px;
+    width: 350px;
+    margin-top: 15px;
+    background-color: black;
+    border-radius: 50px;
+    background-image: url(https://plus.unsplash.com/premium_photo-1700327984043-bc987c39b9e1?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-size: cover;
+    background-position: left;
+    padding: 5px;
+}
+.video .play{
+    height: 100%;
+    width: 75px;
+    background-color: black;
+    border-radius: 90%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.play i{
+    font-size: 33px;
+    color: #D5FF40;
+}
+section .hero-part2{
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    /* background-color: rgb(78, 78, 251); */
+    h1{
+        font-size: 200px;
+        line-height: 150px;
+    }
+    p{
+        width: 500px;
+        font-size: 25px;
+        font-weight: 500;
+    }
+}
+
+section .agency{
+    height: 150px;
+    width: 100%;
+    /* background-color: antiquewhite; */
+    display: flex;
+    align-items: center;
+
+    h4{
+        font-size: 18px;
+        font-weight: 500;
+        border: 1.5px solid black;
+        padding: 10px 20px;
+        border-radius: 50px;
+        margin-left: 10px;
+        margin-right: 10px;
+        i{
+            padding-right: 10px;
+        }
+    }
+}
+
+.image{
+    height:600px;
+    width: 90%;
+    border-top-left-radius: 180px;
+    border-top-right-radius: 180px;
+    position: relative;
+    margin-left: 5%;
+    background-image: url(https://cdn.prod.website-files.com/64e7340b7d897bf0c7179e52/64ebbe14414665ada632fb9e_hero%20big%20image-min.png);
+    background-size: cover;
+}
+
+.image .arrow{
+    height: 180px;
+    width: 180px;
+    background-color: black;
+    color: #D5FF40;
+    border-radius: 50%;
+    position: absolute;
+    right: 15%;
+    top: -10%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    i{
+        font-size: 120px;
+    }
+}
+
+.slide-section{
+    height: 150px;
+    width: 100%;
+    background-color: black;
+    padding: 50px 10px;
+}
+.slide-content{
+    color: #D5FF40;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    h2{
+        font-size: 55px;
+    }
+    i{
+        font-size: 55px;
+    }
+}
+
+.our-services{
+    height: 100%;
+    width: 100%;
+    background-color: #171717;
+}
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.container .heading{
+    width: 60%;
+    padding: 30px 0px;
+    h2{
+        font-size: 90px;
+        color: #909090;
+    }
+    p{
+        margin-top: 10px;
+        font-size: 18px;
+        font-weight: 600;
+        color: #909090;
+    }
+}
+.components{
+    width: 40%;
+    padding: 0px 20px;
+    padding-top: 80px;
+
+}
+.components-part1{
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 20px 0px;
+}
+.components-part2{  
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.components h4{
+    color: #909090;
+    border: 2px solid #909090;
+    border-radius: 50px;
+    padding: 5px 10px;
+    i{
+        font-size: 20px;
+        font-weight: 500;
+        padding-right: 10px;
+    }
+}
